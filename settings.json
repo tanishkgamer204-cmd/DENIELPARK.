@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "DarkZyroxBot1.0",
+    "username": "bot",
     "password": "",
     "type": "offline"
   },
   "server": {
     "ip": "DarkZyroxBot1.0",
     "port": 27778,
-    "version": "1.20.1",
+    "version": "1.26.70",
     "try-creative": false
   },
   "position": {
@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to DarkZyroxYt!",
-        "Join DarkZyroxYT dc server https://discord.gg/8AHzsrMquH"
+        "I'm a bot",
+        "hello!",
+            "banan kela"
       ]
     },
     "chat-log": true,
